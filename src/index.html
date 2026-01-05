@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassmorphism App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="app-container">
+    <div data-tauri-drag-region class="titlebar">
+      <div class="titlebar-button" id="titlebar-minimize">
+        <img src="https://api.iconify.design/mdi:minus.svg" alt="minimize" />
+      </div>
+      <div class="titlebar-button" id="titlebar-maximize">
+        <img src="https://api.iconify.design/mdi:window-maximize.svg" alt="maximize" />
+      </div>
+      <div class="titlebar-button" id="titlebar-close">
+        <img src="https://api.iconify.design/mdi:window-close.svg" alt="close" />
+      </div>
+    </div>
+    <div class="background-mesh"></div>
+
+    <main class="glass-container">
+      <header>
+        <h1>Welcome Back</h1>
+        <p>Experience the future of UI design.</p>
+      </header>
+
+      <section class="content">
+        <div class="card">
+          <h3>Analytics</h3>
+          <p>Real-time data visualization.</p>
+          <div class="chart-placeholder"></div>
+        </div>
+        <div class="card">
+          <h3>Settings</h3>
+          <p>Customize your experience.</p>
+        </div>
+      </section>
+
+      <footer>
+        <button id="openPopupBtn" class="premium-btn">Open Popup</button>
+      </footer>
+    </main>
+
+    <div id="popupOverlay" class="overlay hidden">
+      <div class="popup glass-popup">
+        <div class="popup-header">
+          <h2>Special Offer</h2>
+          <button id="closePopupBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="popup-content">
+          <p>Unlock premium features with our glassmorphism UI kit today.</p>
+          <button class="action-btn">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
